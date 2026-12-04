@@ -1,0 +1,60 @@
+# Python cache and compiled files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# IDE and OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Python packaging / test / tooling
+build/
+dist/
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Logs
+*.log
+
+# Ultralytics / YOLO training outputs and caches
+runs/
+wandb/
+*.cache
+
+# Datasets and raw/private CCTV footage
+datasets/
+dataset/
+data/raw/
+*.mp4
+*.avi
+*.mov
+*.mkv
+
+# Temporary outputs
+results/temp/
+temp/
+tmp/
+
+# Keep trained model weights if you intentionally add them.
+# For large weights, use Git LFS or a trusted external download link.
