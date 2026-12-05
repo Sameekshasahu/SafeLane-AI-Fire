@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # SafeLane-AI: AI-Based Emergency Detection System
 
 SafeLane-AI is a computer-vision-based emergency detection project. The current prototype focuses on **fire detection** from a live video feed using a YOLO model and OpenCV.
@@ -146,3 +147,7 @@ This is an academic prototype, not a certified life-safety system. It may produc
 ## Contributions
 
 Team members can contribute through feature branches and pull requests. Describe each change and include relevant test evidence when submitting a pull request.
+=======
+# SafeLane-AI
+SafeLane-AI is an AI-powered real-time fire detection and emergency alert system that uses a trained YOLO11s object-detection model to identify visible fire in CCTV footage and video streams. 
+>>>>>>> 21800a4dab800acab00bdc226e87c04e30a783c8
