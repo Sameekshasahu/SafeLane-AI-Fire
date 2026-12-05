@@ -1,7 +1,6 @@
-<<<<<<< HEAD
 # SafeLane-AI: AI-Based Emergency Detection System
 
-SafeLane-AI is a computer-vision-based emergency detection project. The current prototype focuses on **fire detection** from a live video feed using a YOLO model and OpenCV.
+SafeLane-AI is an AI-powered real-time fire detection and emergency alert system that uses a trained YOLO11s object-detection model and OpenCV to identify visible fire in CCTV footage and video streams.
 
 The project is being developed by four B.Tech CSE students at United College of Engineering and Research (UCER), Naini, Prayagraj.
 
@@ -60,10 +59,10 @@ The exact filenames may differ depending on the files added by the team.
 
 ```text
 SafeLane-AI/
-├── notebooks/             # Jupyter notebooks for detection and testing
-├── src/                   # Python source files, if separated from notebooks
-├── models/                # Trained model weights (if shared)
+├── Notebooks/             # Jupyter notebooks for detection and testing
+├── model/                 # Trained YOLO model weights (best.pt)
 ├── results/               # Sample output images and screenshots
+├── safelane_app.py        # FastAPI localhost web app for live fire detection
 ├── requirements.txt       # Python package dependencies
 ├── README.md
 └── .gitignore
@@ -111,7 +110,19 @@ If the model file is too large for a normal GitHub upload, use Git LFS or provid
 
 ### 5. Run the project
 
-Open the relevant notebook from the `notebooks/` directory in Jupyter Notebook or JupyterLab and run its cells in order.
+#### Option A: Localhost Web App (Recommended)
+
+Run the FastAPI server from the repository root:
+
+```bash
+python safelane_app.py
+```
+
+Then open `http://127.0.0.1:8000` in your browser to stream your webcam / OBS Virtual Camera, test the sample image, or upload images for fire detection.
+
+#### Option B: Jupyter Notebook
+
+Open the notebook from the `Notebooks/` directory in Jupyter Notebook or JupyterLab and run its cells in order.
 
 For a live CCTV demonstration through gCMOB and OBS, make sure the gCMOB feed is visible and OBS Virtual Camera is running before starting the detection notebook/script. Select the correct video capture source in the code.
 
@@ -147,7 +158,3 @@ This is an academic prototype, not a certified life-safety system. It may produc
 ## Contributions
 
 Team members can contribute through feature branches and pull requests. Describe each change and include relevant test evidence when submitting a pull request.
-=======
-# SafeLane-AI
-SafeLane-AI is an AI-powered real-time fire detection and emergency alert system that uses a trained YOLO11s object-detection model to identify visible fire in CCTV footage and video streams. 
->>>>>>> 21800a4dab800acab00bdc226e87c04e30a783c8
