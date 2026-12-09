@@ -138,16 +138,15 @@ The following are planned extensions and should be treated as future work until 
 - GPS-based incident location.
 - Remote notifications to designated responders.
 - Short video-clip evidence around an incident.
-- Integration of multiple emergency categories into a unified response workflow.
-
+- Integration of multiple emergency categories into a unified response workflow 
 ## Team
 
 **United College of Engineering and Research (UCER), Naini, Prayagraj**
 
+- Sameeksha Sahu
 - Prakher Singh
-- Harshit Tiwari
-- Pratha Yadav
-- Prateek Yadav
+- Lokendra Dubey
+- Pratha Yadav 
 
 **Project Supervisor:** Dr. Snehlata, Assistant Professor
 
