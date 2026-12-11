@@ -130,7 +130,8 @@ For a live CCTV demonstration through gCMOB and OBS, make sure the gCMOB feed is
 
 ## Future Scope
 
-The following are planned extensions and should be treated as future work until implemented and tested:
+The following are planned extensions and should be treated as future work 
+until implemented and tested:
 
 - Smoke detection.
 - Road-accident and other emergency-event detection.
@@ -147,8 +148,6 @@ The following are planned extensions and should be treated as future work until 
 - Prakher Singh
 - Lokendra Dubey
 - Pratha Yadav 
-
-**Project Supervisor:** Dr. Snehlata, Assistant Professor
 
 ## Responsible Use
 
